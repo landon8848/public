@@ -1,5 +1,0 @@
-{
-  "name": "skill-scout",
-  "version": "0.1.0",
-  "description": "Passively captures Claude Code work patterns and reports recurring workflows as skill candidates."
-}
